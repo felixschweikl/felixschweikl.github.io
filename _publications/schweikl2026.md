@@ -20,7 +20,7 @@ bibtex: |
     note = {e2026JH001348 2026JH001348},
     abstract = {Abstract The Hp30 geomagnetic index reflects the geomagnetic disturbances on a planetary scale with a high temporal resolution of 30 min. In this work, we develop forecasting models of Hp30 for horizons of 0.5, 3, 6, and 9 h ahead using extreme gradient boosting (XGBoost) algorithm. We develop a separate model for each of the horizons, and use the time-history of solar wind data provided by the Advanced Composition Explorer (ACE) mission at the L1 point, as well as the history of the Hp30 index. We evaluate the performance of the models using various metrics and show strong predictive performance, especially for the events with Hp30 values up to 7. The overall performance decreases for strong events driven by the coronal mass ejections (CMEs), especially for longer horizons of 6 and 9 h ahead. These results provide a useful methodological framework that includes multi-hour predictions of the Hp30 and can also be applied to forecasting other geomagnetic indices.},
     year = {2026}
-}
+  }
 
 
 
