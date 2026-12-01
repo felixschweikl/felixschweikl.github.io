@@ -3,9 +3,9 @@ title: "Machine Learning Forecasting of the Geomagnetic Hp30 Index"
 authors: "Felix Schweikl"
 venue: "Ludwig-Maximilians-Universität München"
 date: 2026-09-11
-excerpt: "Journal Publication. This work presents a machine learning approach to forecasting the geomagnetic Hp30 index up to 21 hours ahead using a direct forecasting strategy. The models use input data from the preceding 12 hours, including solar wind measurements from the ACE  spacecraft, seasonal input data and past Hp30 index values.
+excerpt: "Journal Publication. This work presents a machine learning approach to forecasting the geomagnetic Hp30 index up to 21 hours ahead using a direct forecasting strategy. The models use input data from the preceding 12 hours, including solar wind measurements from the ACE  spacecraft, seasonal input data and past Hp30 index values."
 bibtexurl: '/files/schweikl2026.bib'
-paperurl: "https://felixschweikl.github.io/404"
+paperurl: "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JH001348"
 bibtex: |
   @article{https://doi.org/10.1029/2026JH001348,
     author = {Schweikl, Felix and Scheipl, Fabian and Kronberg, Elena A. and Matzka, Jürgen},
