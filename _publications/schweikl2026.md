@@ -1,7 +1,7 @@
 ---
 title: "Machine Learning Forecasting of the Geomagnetic Hp30 Index"
-authors: "Felix Schweikl"
-venue: "Ludwig-Maximilians-Universität München"
+authors: "Felix Schweikl, Fabian Scheipl, Elena A. Kronberg, Jürgen Matzka"
+venue: "JGR: Machine Learning and Computation"
 date: 2026-09-11
 excerpt: "Journal Publication. This work presents a machine learning approach to forecasting the geomagnetic Hp30 index up to 21 hours ahead using a direct forecasting strategy. The models use input data from the preceding 12 hours, including solar wind measurements from the ACE  spacecraft, seasonal input data and past Hp30 index values."
 bibtexurl: '/files/schweikl2026.bib'
@@ -27,9 +27,8 @@ bibtex: |
     
 ---
 
-Text ...
-
-
+This study follows up on my Master's thesis and further improves the forecasting performance of the geomagnetic Hp30 index. The machine learning technique XGBoost was used to predict the Hp30 index up to 21 hours ahead using a direct forecasting strategy. The models use input data from the preceding 12 hours, including solar wind measurements from the ACE spacecraft, seasonal input data and past Hp30 index values. The forecast performance is evaluated on various metrics, and some forecasting examples for magnetic storms are provided.
+This work was conducted in collaboration with Fabian Scheipl, Elena A. Kronberg and Jürgen Matzka.
 
 
 📄 [PDF herunterladen](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JH001348) 
